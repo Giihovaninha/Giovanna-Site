@@ -1,0 +1,332 @@
+
+     :root {
+        --ink: #192334;
+        --muted: #687386;
+        --blue: #805ad5;
+        --blue-dark: #6841b7;
+        --blue-soft: #f4effc;
+        --line: #dde3ed;
+        --sidebar-width: 240px;
+      }
+
+      body {
+        color: var(--ink);
+        background: #f8fafc;
+      }
+
+      .site-header {
+        position: fixed;
+        inset: 0 auto 0 0;
+        z-index: 1000;
+        width: var(--sidebar-width);
+        overflow-y: auto;
+        background: #fff;
+        border-right: 1px solid var(--line);
+        box-shadow: 4px 0 24px rgba(25, 35, 52, 0.04);
+      }
+
+      .site-header .container {
+        width: 100%;
+        max-width: none;
+        padding: 0 1.25rem;
+      }
+
+      .sidebar-brand {
+        display: block;
+        padding: 1.75rem 0 1.5rem;
+        color: var(--ink);
+        font-size: 1.15rem;
+        font-weight: 800;
+        line-height: 1.3;
+        text-decoration: none;
+      }
+
+      .sidebar-brand span {
+        display: block;
+        margin-top: 0.25rem;
+        color: var(--muted);
+        font-size: 0.8rem;
+        font-weight: 500;
+      }
+
+      .custom-nav {
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .custom-nav a {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 0.8rem 0.75rem;
+        border-radius: 0.75rem;
+        color: var(--ink);
+        text-decoration: none;
+        font-weight: 600;
+        transition: color 0.2s ease, background-color 0.2s ease;
+      }
+
+      .custom-nav a:hover,
+      .custom-nav a:focus-visible {
+        color: var(--blue);
+        background: var(--blue-soft);
+      }
+
+      .custom-nav svg {
+        flex: 0 0 auto;
+      }
+
+      main,
+      footer {
+        margin-left: var(--sidebar-width);
+      }
+
+      .hero {
+        min-height: 470px;
+        display: flex;
+        align-items: center;
+        background:
+          linear-gradient(135deg, rgba(244, 239, 252, 0.95), rgba(248, 250, 252, 0.82)),
+          radial-gradient(circle at 85% 20%, #dacafa 0, transparent 24%);
+      }
+
+      .hero-name {
+        color: var(--blue);
+      }
+
+      .eyebrow {
+        color: var(--blue);
+        font-size: 0.85rem;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .hero p {
+        max-width: 650px;
+        color: var(--muted);
+        font-size: 1.1rem;
+      }
+
+      .profile-photo {
+        width: min(320px, 75vw);
+        aspect-ratio: 1;
+        object-fit: cover;
+        border: 10px solid #fff;
+        border-radius: 50%;
+        box-shadow: 0 20px 50px rgba(49, 87, 213, 0.18);
+      }
+
+      .photo-column {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .btn-primary {
+        background: var(--blue);
+        border-color: var(--blue);
+      }
+
+      .btn-primary:hover {
+        background: var(--blue-dark);
+        border-color: var(--blue-dark);
+      }
+
+      .btn-outline-primary {
+        color: var(--blue);
+        border-color: var(--blue);
+      }
+
+      .btn-outline-primary:hover {
+        color: #fff;
+        background: var(--blue);
+        border-color: var(--blue);
+      }
+
+      .section {
+        padding: 72px 0;
+      }
+
+      .section-title {
+        font-size: 2rem;
+        font-weight: 800;
+      }
+
+      .skill-card,
+      .experience-card {
+        height: 100%;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 1.5rem;
+        box-shadow: 0 10px 30px rgba(25, 35, 52, 0.04);
+      }
+
+      .skill-card {
+        text-align: center;
+        transition: transform 0.2s ease, border-color 0.2s ease;
+      }
+
+      .skill-card:hover {
+        transform: translateY(-4px);
+        border-color: #c7b4ec;
+      }
+
+      .skill-card strong {
+        display: block;
+      }
+
+      .skill-platform {
+        display: flex;
+        align-items: center;
+        gap: 0.9rem;
+        text-align: left;
+      }
+
+      .platform-icon {
+        display: grid;
+        width: 2.75rem;
+        height: 2.75rem;
+        flex: 0 0 2.75rem;
+        place-items: center;
+        border-radius: 0.75rem;
+        background: var(--blue-soft);
+        color: var(--blue);
+      }
+
+      .platform-icon svg {
+        width: 1.5rem;
+        height: 1.5rem;
+      }
+
+      .platform-icon text {
+        fill: currentColor;
+        font-family: Arial, sans-serif;
+        font-size: 9px;
+        font-weight: 700;
+      }
+
+      .experience-card {
+        border-left: 4px solid var(--blue);
+      }
+
+      .publication-card {
+        overflow: hidden;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        box-shadow: 0 10px 30px rgba(25, 35, 52, 0.04);
+      }
+
+      .publication-media {
+        display: grid;
+        min-height: 320px;
+        max-height: 440px;
+        place-items: center;
+        background: #f1f3f8;
+      }
+
+      .publication-media img {
+        width: 100%;
+        height: 100%;
+        max-height: 440px;
+        object-fit: contain;
+      }
+
+      .publication-media--text {
+        padding: 2rem;
+        color: var(--blue-dark);
+        text-align: center;
+        background: var(--blue-soft);
+      }
+
+      .publication-media--text strong {
+        display: block;
+        font-size: clamp(1.5rem, 4vw, 2.5rem);
+      }
+
+      .publication-caption {
+        padding: 1.5rem;
+      }
+
+      .publications-carousel .carousel-indicators {
+        position: static;
+        margin: 1rem 0 0;
+      }
+
+      .publications-carousel .carousel-indicators button {
+        background-color: var(--blue);
+      }
+
+      .publications-carousel .carousel-control-prev-icon,
+      .publications-carousel .carousel-control-next-icon {
+        padding: 1rem;
+        border-radius: 50%;
+        background-color: rgba(25, 35, 52, 0.72);
+        background-size: 60%;
+      }
+
+      .muted-label {
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .linkedin-link {
+        color: var(--blue);
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        background: #fff;
+      }
+
+      @media (max-width: 767.98px) {
+        .site-header {
+          position: static;
+          width: auto;
+          overflow: visible;
+          border-right: 0;
+          border-bottom: 1px solid var(--line);
+        }
+
+        .site-header .container {
+          padding: 0 1rem;
+        }
+
+        .sidebar-brand {
+          padding: 1rem 0 0.25rem;
+        }
+
+        .custom-nav {
+          flex-direction: row;
+          gap: 0.25rem;
+          overflow-x: auto;
+          padding-bottom: 0.75rem;
+        }
+
+        .custom-nav a {
+          white-space: nowrap;
+        }
+
+        main,
+        footer {
+          margin-left: 0;
+        }
+
+        .hero {
+          min-height: 420px;
+        }
+        .formacao{
+          fill: currentColor;
+        font-family: Arial, sans-serif;
+        font-size: 9px;
+        font-weight: 700;
+        }
+      }
